@@ -37,7 +37,7 @@ http://127.0.0.1:8000
 
 ## 常用修改位置
 
-- 头像：替换 `assets/img/profile.jpeg`。
+- 头像：替换 `assets/img/profile.png`。
 - Logo：替换或新增 `icons/` 目录里的图片，页面当前使用 `LMU_Muenchen_Logo.svg.png`、`Huawei_Standard_logo.svg.png`、`NUS.png`、`TJU_logo.png`、`Google_Scholar_logo.svg.png` 和 `linkedin.webp`。
 - 标题和个人简介：修改 `index.html` 顶部 hero 区域。
 - 研究方向：修改 `#research` 区域的三个 `research-item`。
