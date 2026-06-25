@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 430" role="img" aria-label="Stylized world visitor map">
+  <rect width="880" height="430" rx="16" fill="#fffaf1"/>
+  <g fill="#d8c8b2" opacity=".9">
+    <path d="M122 142c25-33 72-47 119-33 31 9 47 31 72 47 22 14 51 15 72 31 17 13 23 34 10 51-15 20-46 18-69 12-30-8-58-14-90-9-29 4-60 10-85-8-19-13-25-32-39-50-9-12-4-28 10-41Z"/>
+    <path d="M256 255c26 10 53 17 79 33 25 16 40 41 39 70-1 22-9 43-20 63-43-23-77-58-100-102-11-21-15-45 2-64Z"/>
+    <path d="M419 111c39-32 97-37 139-8 21 14 37 36 61 43 30 9 65-5 94 8 21 9 32 33 23 53-11 23-41 25-64 20-32-7-61-21-95-16-28 4-52 21-81 24-31 4-66-7-81-36-15-30-20-64 4-88Z"/>
+    <path d="M520 244c23-8 51-8 73 4 19 11 34 32 56 36 19 3 38-8 57-4 27 6 38 41 19 61-19 20-54 13-76 2-26-13-50-25-80-19-24 4-50 13-71-2-26-18-11-67 22-78Z"/>
+    <path d="M705 257c28-13 67 1 80 29 13 29-2 68-30 82-22 11-50 8-70-7-17-13-29-35-24-56 4-20 21-39 44-48Z"/>
+  </g>
+  <g fill="none" stroke="#cdbda6" stroke-width="1">
+    <path d="M80 102h720"/>
+    <path d="M80 175h720"/>
+    <path d="M80 248h720"/>
+    <path d="M80 321h720"/>
+    <path d="M180 62v326"/>
+    <path d="M310 62v326"/>
+    <path d="M440 62v326"/>
+    <path d="M570 62v326"/>
+    <path d="M700 62v326"/>
+  </g>
+  <g fill="#a75f2b">
+    <circle cx="474" cy="154" r="7"/>
+    <circle cx="639" cy="290" r="6"/>
+    <circle cx="292" cy="189" r="5"/>
+    <circle cx="728" cy="304" r="5"/>
+    <circle cx="536" cy="209" r="4"/>
+  </g>
+  <g fill="#713d20" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">
+    <text x="42" y="398">Visitor Map</text>
+  </g>
+  <g fill="#6f665c" font-family="Inter, Arial, sans-serif" font-size="13">
+    <text x="42" y="418">Replace with live visitor-map widget after deployment</text>
+  </g>
+</svg>
