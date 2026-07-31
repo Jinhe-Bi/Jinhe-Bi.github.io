@@ -418,6 +418,8 @@ h4 {
 .authors,
 .venue,
 .recognition-list,
+.news-list,
+.service-list,
 .visitor-panel p {
   color: var(--muted);
 }
@@ -425,6 +427,8 @@ h4 {
 .research-item p,
 .cv-item p,
 .recognition-list p,
+.news-list p,
+.service-list p,
 .visitor-panel p {
   margin-bottom: 0;
 }
@@ -536,6 +540,34 @@ h4 {
   display: grid;
   gap: 0;
   border-top: 1px solid var(--line);
+}
+
+.news-list,
+.service-list {
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+
+.news-item,
+.service-item {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.news-item time,
+.service-item span {
+  color: var(--accent);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.news-item p,
+.service-item p {
+  font-size: 0.93rem;
 }
 
 .open-source-item {
@@ -732,6 +764,8 @@ h4 {
   }
 
   .open-source-item,
+  .news-item,
+  .service-item,
   .recognition-item {
     grid-template-columns: 1fr;
     gap: 0.2rem;
